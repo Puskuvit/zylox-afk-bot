@@ -1,0 +1,11 @@
+{
+  "name": "zylox-afk-bot",
+  "version": "1.0.0",
+  "main": "afkbot.js",
+  "scripts": {
+    "start": "node afkbot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.20.1"
+  }
+}
