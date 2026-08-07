@@ -10,8 +10,8 @@ http.createServer((req, res) => {
   console.log(`🌐 HTTP Web Sunucu ${PORT} portunda başlatıldı. (Render zaman aşımı engellendi)`);
 });
 
-const BOT_USERNAME = 'zyloxafkbot';
-const SERVER_IP = 'ZyloxNw.aternos.me';
+const BOT_USERNAME = 'zylox';
+const SERVER_IP = 'ElitGamePvP.aternos.me';
 const SERVER_PORT = 29318;
 const PASSWORD = 'Abecigkofte';
 
