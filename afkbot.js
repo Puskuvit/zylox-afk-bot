@@ -11,7 +11,7 @@ http.createServer((req, res) => {
 });
 
 const BOT_USERNAME = 'zylox';
-const SERVER_IP = 'ElitGamePvP.aternos.me';
+const SERVER_IP = 'ElitGamesPvP.aternos.me';
 const SERVER_PORT = 29318;
 const PASSWORD = 'Abecigkofte';
 
